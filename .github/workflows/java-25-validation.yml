@@ -64,4 +64,7 @@ jobs:
           grep -Fq 'Juan Luna Santibanez' /tmp/cop2800-page.html
           grep -Fq 'COP2800-2267-6627' /tmp/cop2800-page.html
           grep -Fq 'Java Budget Tracker' /tmp/cop2800-page.html
+          grep -Fq 'Results backed by tests.' /tmp/cop2800-page.html
+          grep -Fq 'View source' /tmp/cop2800-page.html
+          grep -Fq 'Presentation Q&amp;A' /tmp/cop2800-page.html
           echo "PASS: public HTTPS homepage responds and contains expected identity"
