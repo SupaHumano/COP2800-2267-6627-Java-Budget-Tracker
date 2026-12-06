@@ -8,7 +8,7 @@
 ## Qué contiene
 
 - **Obligatorio en el documento:** `Main.java`, `BudgetManager.java`, `Transaction.java`, `README.md`, `sample-data.csv`.
-- **Apoyo opcional al estudio:** `docs/ORAL_QA_EN_ES.md` (42 preguntas), `docs/REQUIREMENTS_MATRIX.md`, `docs/ARCHITECTURE.md`, `docs/TEST_PLAN.md`, `docs/PRIOR_WORK_REVIEW.md` y `tests/`.
+- **Apoyo opcional al estudio:** `docs/ORAL_QA_EN_ES.md` (42 preguntas), `docs/REQUIREMENTS_MATRIX.md`, `docs/ARCHITECTURE.md`, `docs/TEST_PLAN.md` y `tests/`.
 - **Portafolio opcional:** `docs/index.html`, que solo ilustra visualmente la aplicación Java.
 
 ## Preparar el entorno

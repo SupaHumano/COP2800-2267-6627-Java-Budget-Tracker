@@ -268,7 +268,7 @@ These questions cover the Java concepts behind the Budget Tracker, the decisions
 3. Compile the three Java files and run `java Main`.
 4. Add an income and an expense; inspect the history and balance.
 5. Save to `transactions.csv`; exit, restart, and verify the same records.
-6. Explain why this is a console Java app rather than a web or machine-learning application.
+6. Explain why the program runs in the console rather than in a web browser.
 7. Explain the difference between required work and optional portfolio presentation.
 
 **Course policy:** The final-project instructions allow AI tools for understanding concepts, not for writing the final submitted solution. The questions help me review the design and explain it accurately; any submitted work must follow Professor Huertas' authorship rules.

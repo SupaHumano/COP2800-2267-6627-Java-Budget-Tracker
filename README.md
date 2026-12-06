@@ -70,7 +70,6 @@ COP2800-2267-6627-Java-Budget-Tracker/
 │   ├── ORAL_QA_EN_ES.md         # Bilingual presentation Q&A
 │   ├── TEST_PLAN.md             # Acceptance scenarios and verification status
 │   ├── QUALITY_AUDIT.md          # QA findings and corrective actions
-│   ├── PRIOR_WORK_REVIEW.md     # Review of 7 prior machine learning repos
 │   ├── GITHUB_SETUP.md          # Deployed repository and Pages setup
 │   └── index.html               # Optional static visual portfolio (not the Java app)
 └── tests/                       # Additional verification scripts
