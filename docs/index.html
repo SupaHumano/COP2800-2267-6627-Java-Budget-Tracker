@@ -3,7 +3,7 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="Java Budget Tracker academic learning showcase · Juan Luna Santibanez · COP2800-2267-6627 · Professor Andres Huertas · Miami Dade College.">
+  <meta name="description" content="Java Budget Tracker project overview · Juan Luna Santibanez · COP2800-2267-6627 · Professor Andres Huertas · Miami Dade College.">
   <meta name="color-scheme" content="dark">
   <title>Java Budget Tracker | Juan Luna Santibanez | COP2800</title>
   <style>
@@ -69,7 +69,7 @@
   <div class="container">
     <header class="top">
       <a class="brand" href="#top" aria-label="Budget Tracker home"><span class="brandmark">$</span><span>BUDGET / TRACKER</span></a>
-      <nav class="nav" aria-label="Page navigation"><a href="#features">Features</a><a href="#architecture">Architecture</a><a href="#run">Run locally</a></nav>
+      <nav class="nav" aria-label="Page navigation"><a href="#features">Features</a><a href="#architecture">Architecture</a><a href="#quality">Verification</a><a href="#run">Run locally</a><a href="https://github.com/SupaHumano/COP2800-2267-6627-Java-Budget-Tracker" target="_blank" rel="noopener noreferrer">GitHub ↗</a></nav>
     </header>
     <main id="top">
       <div class="hero">
@@ -78,7 +78,7 @@
           <h1>Money, made <span class="gradient">clear.</span></h1>
           <p class="lead">Juan Luna Santibanez · Professor Andres Huertas. A focused budget-tracking console application: built around clean Java classes, dependable calculations, and human-readable transaction history.</p>
           <div class="pills"><span class="pill">Object-oriented</span><span class="pill">ArrayList</span><span class="pill">CSV persistence</span><span class="pill">No dependencies</span></div>
-          <div class="links"><a class="button" href="#run">Explore setup <span aria-hidden="true">↗</span></a><a class="button secondary" href="#architecture">How it works <span aria-hidden="true">→</span></a></div>
+          <div class="links"><a class="button" href="https://github.com/SupaHumano/COP2800-2267-6627-Java-Budget-Tracker" target="_blank" rel="noopener noreferrer">View source <span aria-hidden="true">↗</span></a><a class="button secondary" href="#run">Run locally <span aria-hidden="true">→</span></a><a class="button secondary" href="https://github.com/SupaHumano/COP2800-2267-6627-Java-Budget-Tracker/blob/main/docs/ORAL_QA_EN_ES.md" target="_blank" rel="noopener noreferrer">Presentation Q&A <span aria-hidden="true">↗</span></a></div>
           <p class="tiny">Portfolio showcase only. The actual Java application runs in a terminal or IDE.</p>
         </div>
         <div class="glass" role="img" aria-label="Example budget dashboard showing a balance of 1884 dollars and 26 cents">
@@ -115,6 +115,15 @@
           <div class="arch"><div class="num">03 / DATA MODEL</div><h3>Transaction.java</h3><p>Represents an income or expense with amount, category, description, date, and type.</p></div>
         </div>
       </section>
+      <section id="quality">
+        <div class="eyebrow">Verification</div><h2>Results backed by tests.</h2>
+        <p class="sectionlead">The Java source compiles under Eclipse Temurin JDK 25 in GitHub Actions. Automated checks cover monetary totals, validation, CSV persistence, repeated loading, and restarting the console program.</p>
+        <div class="architecture">
+          <div class="arch"><div class="num">01 / RUNTIME</div><h3>Java 25</h3><p>The project uses the standard library and the exact JDK major version specified by the course.</p></div>
+          <div class="arch"><div class="num">02 / FUNCTIONAL CHECKS</div><h3>Input → save → load</h3><p>Tests compare expected balances, verify CSV text and confirm saved records survive a restart.</p></div>
+          <div class="arch"><div class="num">03 / EVIDENCE</div><h3>Reproducible checks</h3><p><a href="https://github.com/SupaHumano/COP2800-2267-6627-Java-Budget-Tracker/actions/workflows/java-25-validation.yml" target="_blank" rel="noopener noreferrer" style="color:#69e5c5;text-decoration:underline">Review GitHub Actions results ↗</a></p></div>
+        </div>
+      </section>
       <section id="run">
         <div class="eyebrow">Get hands-on</div><h2>Run with Java 25.</h2>
         <p class="sectionlead">Install JDK 25 and one supported IDE, then compile the Java source files from the project root. The local CSV file is created when you choose Save Data.</p>
@@ -122,7 +131,7 @@
         <p class="tiny">The application is Java-first. This webpage is a static visual portfolio companion, not an alternative implementation.</p>
       </section>
     </main>
-    <footer class="footer"><span>Juan Luna Santibanez · COP2800 · Professor Andres Huertas · Java learning reference</span><span>Source code · documentation · sample CSV · verification tests</span></footer>
+    <footer class="footer"><span>Juan Luna Santibanez · COP2800 · Professor Andres Huertas · Java Programming · Final Project</span><span>Source code · documentation · sample CSV · verification tests</span></footer>
   </div>
 </body>
 </html>

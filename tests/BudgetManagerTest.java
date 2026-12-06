@@ -70,6 +70,35 @@ public class BudgetManagerTest {
       }
       catch (IllegalArgumentException excpt) { excessPrecisionRejected = true; }
       require(excessPrecisionRejected, "more than two decimal places should be rejected");
-      System.out.println("PASS: balances, CSV round-trip, duplicate protection, invalid data, validation");
+      boolean trailingZeroScaleRejected = false;
+      try {
+         new Transaction(Transaction.Type.INCOME,
+            new BigDecimal("1.000"), "Income", "Invalid precision", date);
+      }
+      catch (IllegalArgumentException excpt) { trailingZeroScaleRejected = true; }
+      require(trailingZeroScaleRejected, "three decimal digits, including trailing zeros, should be rejected");
+
+      boolean negativeRejected = false;
+      try {
+         new Transaction(Transaction.Type.EXPENSE,
+            new BigDecimal("-3.00"), "Food", "Invalid", date);
+      }
+      catch (IllegalArgumentException excpt) { negativeRejected = true; }
+      require(negativeRejected, "negative amount should be rejected");
+
+      boolean emptyDescriptionRejected = false;
+      try {
+         new Transaction(Transaction.Type.INCOME,
+            new BigDecimal("2.00"), "Income", "   ", date);
+      }
+      catch (IllegalArgumentException excpt) { emptyDescriptionRejected = true; }
+      require(emptyDescriptionRejected, "blank description should be rejected");
+
+      boolean invalidQuoteRejected = false;
+      try { Transaction.fromCsvRow("INCOME,2.00,Income,Unclosed \"quote,2026-12-06"); }
+      catch (IllegalArgumentException excpt) { invalidQuoteRejected = true; }
+      require(invalidQuoteRejected, "malformed CSV quotes should be rejected");
+
+      System.out.println("PASS: balances, CSV round-trip, atomic saving, duplicate protection, invalid data, decimal precision and validation");
    }
 }

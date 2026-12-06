@@ -11,7 +11,7 @@ import java.util.List;
 import java.util.Locale;
 import java.util.Scanner;
 
-/** Premium-style terminal interface for the Java Budget Tracker. */
+/** Menu and console input for the Java Budget Tracker. */
 public class Main {
    private static final Path DATA_FILE = Paths.get("transactions.csv");
    private static final NumberFormat MONEY = NumberFormat.getCurrencyInstance(Locale.US);
@@ -105,8 +105,10 @@ public class Main {
       while (true) {
          String input = required(scnr, "Amount (e.g. 125.50)");
          try {
-            BigDecimal value = new BigDecimal(input).setScale(2, RoundingMode.UNNECESSARY);
-            if (value.compareTo(BigDecimal.ZERO) > 0) { return value; }
+            BigDecimal value = new BigDecimal(input);
+            if (value.scale() <= 2 && value.compareTo(BigDecimal.ZERO) > 0) {
+               return value.setScale(2, RoundingMode.UNNECESSARY);
+            }
          }
          catch (NumberFormatException | ArithmeticException excpt) {
             // A friendly validation message is shown below.

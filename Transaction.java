@@ -21,12 +21,10 @@ public final class Transaction {
       if (amount.compareTo(BigDecimal.ZERO) <= 0) {
          throw new IllegalArgumentException("Amount must be greater than zero.");
       }
-      try {
-         this.amount = amount.setScale(2, RoundingMode.UNNECESSARY);
-      }
-      catch (ArithmeticException excpt) {
+      if (amount.scale() > 2) {
          throw new IllegalArgumentException("Amount must have no more than 2 decimal places.");
       }
+      this.amount = amount.setScale(2, RoundingMode.UNNECESSARY);
       this.type = type;
       this.category = validateText(category, "Category");
       this.description = validateText(description, "Description");

@@ -2,7 +2,7 @@
 
 **Course:** COP2800-2267-6627 | **Student:** Juan Luna Santibanez | **Project:** Final Project: Java Budget Tracker
 
-The following requirements are derived from the professor's **3-page project brief**. The **6-page Java installation guide** adds the JDK and IDE requirements. “Reference evidence” describes the supplied learning implementation; it is not a claim of student authorship or awarded credit.
+The following requirements are derived from the professor's **3-page project brief**. The **6-page Java installation guide** adds the JDK and IDE requirements. The table maps each criterion to source files and a way to check it. Passing a test does not imply an instructor-assigned grade.
 
 | Professor requirement | Evidence to review | Verification |
 |---|---|---|

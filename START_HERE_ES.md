@@ -31,12 +31,16 @@ java Main
 
 ## Probar datos de ejemplo
 
-Copia `sample-data.csv` como `transactions.csv` antes de iniciar (si no deseas sobrescribir información existente). Total de ingresos esperado: **$2,700.00**, gastos **$815.74**, saldo **$1,884.26**. Usa el menú para explorar los siete comandos. Recuerda elegir **Save Data** para conservar cambios antes de salir.
+Si todavía no tienes datos propios, copia `sample-data.csv` como `transactions.csv`. Si ya existe `transactions.csv`, primero guarda una copia para no perder tus registros. Total de ingresos esperado: **$2,700.00**, gastos **$815.74**, saldo **$1,884.26**. Usa el menú para explorar los siete comandos. Recuerda elegir **Save Data** para conservar cambios antes de salir.
 
 ## Preparar la presentación
 
 Lee `docs/ORAL_QA_EN_ES.md`, responde de forma propia cada pregunta y comprueba que puedes mostrar el comportamiento en vivo. El material es una **referencia de aprendizaje**; el profesor restringe IA al aprendizaje conceptual y no permite presentar soluciones escritas por IA como trabajo personal.
 
-## Crear el repositorio
+## Repositorio y presentación web
 
-Consulta `docs/GITHUB_SETUP.md`. El repositorio propuesto se llama `SupaHumano/COP2800-2267-6627-Java-Budget-Tracker`, pero **todavía no existe en GitHub**.
+- [Repositorio COP2800 en GitHub](https://github.com/SupaHumano/COP2800-2267-6627-Java-Budget-Tracker)
+- [Presentación web](https://supahumano.github.io/COP2800-2267-6627-Java-Budget-Tracker/)
+- [Pruebas Java 25](https://github.com/SupaHumano/COP2800-2267-6627-Java-Budget-Tracker/actions/workflows/java-25-validation.yml)
+
+Los pasos técnicos están explicados en `docs/GITHUB_SETUP.md`.

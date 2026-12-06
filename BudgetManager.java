@@ -5,6 +5,8 @@ import java.math.BigDecimal;
 import java.nio.charset.StandardCharsets;
 import java.nio.file.Files;
 import java.nio.file.Path;
+import java.nio.file.AtomicMoveNotSupportedException;
+import java.nio.file.StandardCopyOption;
 import java.util.ArrayList;
 import java.util.Collections;
 import java.util.List;
@@ -49,14 +51,29 @@ public final class BudgetManager {
       return getTotalIncome().subtract(getTotalExpenses());
    }
 
+   /** Write to a temporary file before replacing saved data. */
    public void save(Path file) throws IOException {
-      try (BufferedWriter writer = Files.newBufferedWriter(file, StandardCharsets.UTF_8)) {
-         writer.write(CSV_HEADER);
-         writer.newLine();
-         for (Transaction transaction : transactions) {
-            writer.write(transaction.toCsvRow());
+      Path destination = file.toAbsolutePath();
+      Path temporary = Files.createTempFile(destination.getParent(), "budget-", ".tmp");
+      try {
+         try (BufferedWriter writer = Files.newBufferedWriter(temporary, StandardCharsets.UTF_8)) {
+            writer.write(CSV_HEADER);
             writer.newLine();
+            for (Transaction transaction : transactions) {
+               writer.write(transaction.toCsvRow());
+               writer.newLine();
+            }
          }
+         try {
+            Files.move(temporary, destination, StandardCopyOption.REPLACE_EXISTING,
+               StandardCopyOption.ATOMIC_MOVE);
+         }
+         catch (AtomicMoveNotSupportedException excpt) {
+            Files.move(temporary, destination, StandardCopyOption.REPLACE_EXISTING);
+         }
+      }
+      finally {
+         Files.deleteIfExists(temporary);
       }
    }
 
