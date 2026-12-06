@@ -1,0 +1,9 @@
+*.class
+*.jar
+transactions.csv
+.DS_Store
+.idea/
+.vscode/
+*.iml
+/out/
+/build/

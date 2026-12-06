@@ -1,0 +1,128 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Java Budget Tracker academic learning showcase · Juan Luna Santibanez · COP2800-2267-6627 · Professor Andres Huertas · Miami Dade College.">
+  <meta name="color-scheme" content="dark">
+  <title>Java Budget Tracker | Juan Luna Santibanez | COP2800</title>
+  <style>
+    :root { --bg:#080d18;--panel:#111929;--border:#283549;--muted:#a3b3c6;--text:#eef4fb;--mint:#69e5c5;--blue:#82a8ff;--violet:#b5a0ff; }
+    * {box-sizing:border-box}
+    html {scroll-behavior:smooth}
+    body {margin:0;background:radial-gradient(ellipse 74% 42% at 75% -8%,#273157 0%,transparent 75%),radial-gradient(ellipse 48% 32% at 12% 38%,#102a31 0%,transparent 80%),var(--bg);color:var(--text);font:16px/1.6 system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif}
+    a {color:inherit;text-decoration:none}
+    a:focus-visible {outline:3px solid var(--mint);outline-offset:5px;border-radius:5px}
+    .container {width:min(1120px,calc(100% - 48px));margin:0 auto}
+    .top {display:flex;align-items:center;justify-content:space-between;gap:20px;padding:28px 0;border-bottom:1px solid #263144}
+    .brand {display:flex;align-items:center;gap:13px;font-weight:850;letter-spacing:.02em}
+    .brandmark {display:grid;place-items:center;background:linear-gradient(140deg,var(--mint),var(--blue));border-radius:13px;width:40px;height:40px;color:#061220;font-size:23px;box-shadow:0 8px 40px #69e5c52d}
+    .nav {display:flex;gap:28px;flex-wrap:wrap;color:#c6d2e2;font-size:.89rem}
+    .nav a:hover {color:var(--mint)}
+    .hero {display:grid;grid-template-columns:1.05fr 1fr;align-items:center;gap:46px;padding:95px 0 78px}
+    .eyebrow {color:var(--mint);text-transform:uppercase;letter-spacing:.19em;font-size:.75rem;font-weight:800}
+    h1 {font-size:clamp(2.9rem,5.5vw,5.1rem);line-height:1.08;letter-spacing:-.07em;max-width:650px;margin:22px 0 22px}
+    .gradient {background:linear-gradient(95deg,var(--mint),#99befa 55%,var(--violet));-webkit-background-clip:text;background-clip:text;color:transparent}
+    .lead {color:#b8c6d7;font-size:1.1rem;max-width:550px}
+    .pills {display:flex;flex-wrap:wrap;gap:9px;margin:28px 0 32px}
+    .pill {font-size:.79rem;color:#d1dbed;border:1px solid #3a4964;border-radius:40px;padding:8px 12px;background:#192235aa}
+    .links {display:flex;flex-wrap:wrap;gap:12px}
+    .button {display:inline-flex;align-items:center;gap:10px;background:var(--mint);color:#08201d;font-weight:800;padding:13px 21px;border-radius:11px;transition:transform .15s}
+    .button:hover {transform:translateY(-2px)}
+    .secondary {background:#202b3d;color:#e7effe;border:1px solid #394a65}
+    .glass {border:1px solid #3b4a65;background:linear-gradient(155deg,#1a2536,#0f1624 85%);border-radius:18px;box-shadow:0 30px 80px #0008, inset 0 1px 0 #ffffff16;overflow:hidden}
+    .terminal-header {display:flex;align-items:center;justify-content:space-between;padding:15px 20px;border-bottom:1px solid #354155;color:#a9b8c9;font-size:.73rem;letter-spacing:.06em}
+    .lights {display:flex;gap:6px}.lights i {height:8px;width:8px;border-radius:50%;background:#ec7d7d}.lights i:nth-child(2){background:#f5c175}.lights i:nth-child(3){background:#67d9a7}
+    .term-body {padding:25px 28px 28px;font-family:ui-monospace,SFMono-Regular,Menlo,Monaco,Consolas,monospace}
+    .term-kicker {color:var(--mint);font-size:.78rem;letter-spacing:.12em}.term-title {font-size:1.25rem;font-weight:800;margin:6px 0 20px}
+    .balance-title {font:600 .69rem/1.3 system-ui;letter-spacing:.15em;color:#92abc1;text-transform:uppercase;margin-bottom:6px}
+    .balance {font-size:clamp(2rem,3.6vw,2.9rem);font-weight:900;letter-spacing:-.06em;color:#e5fff7}
+    .stats {display:grid;grid-template-columns:1fr 1fr;gap:12px;margin:22px 0}
+    .stat {background:#182438;border:1px solid #293e50;padding:14px 15px;border-radius:10px}
+    .stat-label{color:#92a6b8;font-size:.69rem;letter-spacing:.08em}.stat-value{font-size:1.2rem;font-weight:850;margin-top:4px}
+    .positive {color:var(--mint)}.negative{color:#ffb1a2}
+    .tx-top {display:flex;justify-content:space-between;gap:8px;border-top:1px solid #2d4150;padding:19px 0 13px;font-family:system-ui;font-weight:700;font-size:.76rem}
+    .tx {display:flex;align-items:center;justify-content:space-between;gap:10px;padding:11px 0;color:#c5d2df;font-size:.77rem;border-top:1px solid #263442}
+    .tx em {font-style:normal;font-size:.66rem;color:#7e91a5;display:block}
+    .tx strong {white-space:nowrap}
+    .tiny {font-size:.75rem;color:#91a6bb;margin:13px 0 0}
+    section {padding:42px 0 72px}
+    h2 {font-size:clamp(1.75rem,3vw,2.65rem);letter-spacing:-.045em;line-height:1.2;margin:12px 0 16px}
+    .sectionlead {color:var(--muted);max-width:700px;margin:0 0 30px}
+    .cards {display:grid;grid-template-columns:repeat(3,1fr);gap:15px}
+    .card {padding:27px;border-radius:15px;border:1px solid #29364b;background:linear-gradient(150deg,#141e2f,#0e1725);min-height:190px}
+    .card .glyph {font-size:1.5rem;color:var(--mint)}
+    .card h3 {font-size:1rem;margin:14px 0 9px}.card p {color:#adbdcc;font-size:.88rem;margin:0}
+    .architecture {display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
+    .arch {border:1px solid #35445c;background:#131e2f;border-radius:15px;padding:25px}
+    .arch .num {font:700 .75rem/1.1 ui-monospace,monospace;color:var(--mint)}
+    .arch h3 {margin:14px 0 7px;font-size:1.1rem}.arch p {margin:0;color:var(--muted);font-size:.9rem}
+    .code {background:#090e16;border:1px solid #36465b;border-radius:14px;padding:22px 25px;overflow:auto;font: .94rem/1.95 ui-monospace,SFMono-Regular,Consolas,monospace;color:#dceaff}
+    .code .symbol {color:#88a7f4}.code .comment {color:#8aa3ad}
+    .footer {display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;border-top:1px solid #263245;padding:35px 0 44px;color:#96aabe;font-size:.78rem}
+    @media(max-width:840px){.hero{grid-template-columns:1fr;gap:38px;padding:65px 0 35px}.cards,.architecture{grid-template-columns:repeat(2,1fr)}.nav{gap:15px}}
+    @media(max-width:520px){.container{width:min(100% - 32px,1120px)}.top{align-items:flex-start}.nav{flex-direction:column;gap:5px;text-align:right}.cards,.architecture{grid-template-columns:1fr}.term-body{padding:22px 17px}.hero{padding:48px 0 25px}.stat-value{font-size:1.05rem}}
+    @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.button{transition:none}}
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header class="top">
+      <a class="brand" href="#top" aria-label="Budget Tracker home"><span class="brandmark">$</span><span>BUDGET / TRACKER</span></a>
+      <nav class="nav" aria-label="Page navigation"><a href="#features">Features</a><a href="#architecture">Architecture</a><a href="#run">Run locally</a></nav>
+    </header>
+    <main id="top">
+      <div class="hero">
+        <div>
+          <div class="eyebrow">Miami Dade College · COP2800-2267-6627 · Java 25</div>
+          <h1>Money, made <span class="gradient">clear.</span></h1>
+          <p class="lead">Juan Luna Santibanez · Professor Andres Huertas. A focused budget-tracking console application: built around clean Java classes, dependable calculations, and human-readable transaction history.</p>
+          <div class="pills"><span class="pill">Object-oriented</span><span class="pill">ArrayList</span><span class="pill">CSV persistence</span><span class="pill">No dependencies</span></div>
+          <div class="links"><a class="button" href="#run">Explore setup <span aria-hidden="true">↗</span></a><a class="button secondary" href="#architecture">How it works <span aria-hidden="true">→</span></a></div>
+          <p class="tiny">Portfolio showcase only. The actual Java application runs in a terminal or IDE.</p>
+        </div>
+        <div class="glass" role="img" aria-label="Example budget dashboard showing a balance of 1884 dollars and 26 cents">
+          <div class="terminal-header"><span class="lights" aria-hidden="true"><i></i><i></i><i></i></span><span>JAVA BUDGET TRACKER · SAMPLE PREVIEW</span><span>●</span></div>
+          <div class="term-body">
+            <div class="term-kicker">◈ PERSONAL FINANCE</div><div class="term-title">Budget overview</div>
+            <div class="balance-title">Remaining balance</div><div class="balance">$1,884.26</div>
+            <div class="stats"><div class="stat"><div class="stat-label">TOTAL INCOME</div><div class="stat-value positive">+$2,700.00</div></div><div class="stat"><div class="stat-label">TOTAL EXPENSES</div><div class="stat-value negative">−$815.74</div></div></div>
+            <div class="tx-top"><span>RECENT TRANSACTIONS</span><span style="color:#7e9baf">05 ENTRIES</span></div>
+            <div class="tx"><span>Weekend design project<em>Dec 04 · Income</em></span><strong class="positive">+$200.00</strong></div>
+            <div class="tx"><span>Groceries, fruit and vegetables<em>Dec 03 · Food</em></span><strong class="negative">−$125.75</strong></div>
+            <div class="tx"><span>Monthly housing payment<em>Dec 02 · Rent</em></span><strong class="negative">−$650.00</strong></div>
+          </div>
+        </div>
+      </div>
+      <section id="features">
+        <div class="eyebrow">The essentials</div><h2>Everything you need. Nothing you don't.</h2>
+        <p class="sectionlead">Six key capabilities implemented in standard Java — built to demonstrate how core programming concepts work together.</p>
+        <div class="cards">
+          <div class="card"><div class="glyph">↗</div><h3>Record income</h3><p>Add positive amounts, descriptions, and optional dates for each income source.</p></div>
+          <div class="card"><div class="glyph">↙</div><h3>Track spending</h3><p>Organize expenses by category and keep the original context of every purchase.</p></div>
+          <div class="card"><div class="glyph">≡</div><h3>Explore history</h3><p>Read all transactions with their complete descriptions and dates.</p></div>
+          <div class="card"><div class="glyph">Σ</div><h3>View your balance</h3><p>See income, expenses, and remaining balance calculated with precise decimals.</p></div>
+          <div class="card"><div class="glyph">↓</div><h3>Save data</h3><p>Write a readable CSV file without setting up a database or installing dependencies.</p></div>
+          <div class="card"><div class="glyph">↑</div><h3>Reload safely</h3><p>Restore past transactions from a file and avoid duplicate entries on repeat loads.</p></div>
+        </div>
+      </section>
+      <section id="architecture">
+        <div class="eyebrow">Under the hood</div><h2>Three classes. Clear responsibilities.</h2>
+        <p class="sectionlead">Built to match the final project's object-oriented learning goals, with a lightweight console interface.</p>
+        <div class="architecture">
+          <div class="arch"><div class="num">01 / USER EXPERIENCE</div><h3>Main.java</h3><p>Runs the menu, collects and validates keyboard input, and displays the dashboard.</p></div>
+          <div class="arch"><div class="num">02 / BUSINESS LOGIC</div><h3>BudgetManager.java</h3><p>Stores transactions, computes totals, and reads or writes CSV records.</p></div>
+          <div class="arch"><div class="num">03 / DATA MODEL</div><h3>Transaction.java</h3><p>Represents an income or expense with amount, category, description, date, and type.</p></div>
+        </div>
+      </section>
+      <section id="run">
+        <div class="eyebrow">Get hands-on</div><h2>Run with Java 25.</h2>
+        <p class="sectionlead">Install JDK 25 and one supported IDE, then compile the Java source files from the project root. The local CSV file is created when you choose Save Data.</p>
+        <div class="code"><span class="comment"># Confirm the required course environment</span><br><span class="symbol">$</span> java -version<br><span class="symbol">$</span> javac -version<br><br><span class="comment"># Compile and launch the actual Java program</span><br><span class="symbol">$</span> javac -encoding UTF-8 Main.java BudgetManager.java Transaction.java<br><span class="symbol">$</span> java Main</div>
+        <p class="tiny">The application is Java-first. This webpage is a static visual portfolio companion, not an alternative implementation.</p>
+      </section>
+    </main>
+    <footer class="footer"><span>Juan Luna Santibanez · COP2800 · Professor Andres Huertas · Java learning reference</span><span>Source code · documentation · sample CSV · verification tests</span></footer>
+  </div>
+</body>
+</html>

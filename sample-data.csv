@@ -1,0 +1,6 @@
+type,amount,category,description,date
+INCOME,2500.00,Income,Part-time work,2026-12-01
+EXPENSE,650.00,Rent,Monthly housing payment,2026-12-02
+EXPENSE,125.75,Food,"Groceries, fruit and vegetables",2026-12-03
+INCOME,200.00,Income,Weekend design project,2026-12-04
+EXPENSE,39.99,Entertainment,"Movie night: ""Friends"" edition",2026-12-05
