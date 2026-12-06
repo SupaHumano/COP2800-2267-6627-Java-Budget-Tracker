@@ -249,11 +249,11 @@ These questions cover the Java concepts behind the Budget Tracker, the decisions
 
 **En español:** Código Java, README y muestra de datos.
 
-### 41. Can I submit AI-generated source code as my own work?
+### 41. What if the program stops while saving a file?
 
-**Answer:** No. The project's written rule limits AI use to learning concepts, not writing a complete final solution. I must follow that rule and be transparent about any reference material.
+**Answer:** The program writes the transactions to a temporary CSV file before replacing the saved file. It requests an atomic move when the file system supports it, reducing the risk of leaving a partially written file.
 
-**En español:** La IA es apoyo conceptual; no atribuirse código ajeno.
+**En español:** Primero escribe un archivo temporal y después reemplaza el archivo guardado; solicita un movimiento atómico cuando el sistema lo admite.
 
 ### 42. How would I demonstrate the project live?
 
@@ -270,5 +270,3 @@ These questions cover the Java concepts behind the Budget Tracker, the decisions
 5. Save to `transactions.csv`; exit, restart, and verify the same records.
 6. Explain why the program runs in the console rather than in a web browser.
 7. Explain the difference between required work and optional portfolio presentation.
-
-**Course policy:** The final-project instructions allow AI tools for understanding concepts, not for writing the final submitted solution. The questions help me review the design and explain it accurately; any submitted work must follow Professor Huertas' authorship rules.

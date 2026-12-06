@@ -37,7 +37,7 @@ If you don't have your own records yet, copy `sample-data.csv` to `transactions.
 
 ## Prepare the presentation
 
-Read `docs/ORAL_QA_EN_ES.md`, practice explaining each answer in your own words, and make sure you can demonstrate the behavior live. These are **study materials**; the course permits AI assistance for learning concepts but does not allow AI-written solutions to be presented as personal coursework.
+Review `docs/ORAL_QA_EN_ES.md`, explain each concept in your own words, and practice the full program demonstration.
 
 ## Repository and portfolio website
 

@@ -5,11 +5,17 @@ on:
     branches: [main]
     paths:
       - '**.java'
+      - '**.md'
+      - 'docs/**'
+      - 'sample-data.csv'
       - 'tests/**'
       - '.github/workflows/java-25-validation.yml'
   pull_request:
     paths:
       - '**.java'
+      - '**.md'
+      - 'docs/**'
+      - 'sample-data.csv'
       - 'tests/**'
       - '.github/workflows/java-25-validation.yml'
   workflow_dispatch:
@@ -54,6 +60,8 @@ jobs:
           grep -Fq 'Andres Huertas' START_HERE_EN.md
           test -s docs/index.html
           test -s docs/ORAL_QA_EN_ES.md
+          test -s docs/QUALITY_AUDIT.md
+          test "$(grep -Ec '^### [0-9]+\. ' docs/ORAL_QA_EN_ES.md)" -eq 42
           echo 'PASS: mandatory source and portfolio documentation present'
 
   public-pages-check:

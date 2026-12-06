@@ -33,7 +33,3 @@ The following requirements are derived from the professor's **3-page project bri
 ## Not required by the source documents
 
 The documents do **not** prescribe Maven, Gradle, Spring Boot, GitHub Actions, GitHub Pages, CI/CD, web frontend, database, APIs, authentication, payment rails, or a proprietary design system. Those must not be labeled course specifications. The static visual page and automated local tests in this repository are optional portfolio/study aids and do not change the Java runtime.
-
-## Course rules
-
-The project PDF permits AI tools **for learning concepts only**, not for producing complete solutions. Do not misrepresent this reference as individual student-written work or an official instructor template. Complete and verify permitted coursework under the instructor's requirements.

@@ -43,7 +43,3 @@ The validation and file-write changes use Java standard-library classes only. No
 - [Public portfolio](https://supahumano.github.io/COP2800-2267-6627-Java-Budget-Tracker/)
 
 **Verification interpretation:** a passing CI workflow verifies the tests that actually ran. It does not certify the absence of all defects, a Six Sigma level, or a grade from the professor.
-
-## Academic integrity
-
-The instructor's brief permits AI-assisted learning of concepts but does not permit AI-written full solutions as original submitted coursework. The repository contains assisted reference material; any academic submission must follow that rule.

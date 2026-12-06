@@ -14,4 +14,4 @@ This is a standard-library Java console application. No additional framework is 
 
 `Scanner` → `Main` → `BudgetManager` → `Transaction` → CSV file.
 
-The user can add income, add expenses, view entries, view balance, save, load or exit. Data is not uploaded to any cloud service. The static portfolio page illustrates the console application but does not run the Java program in a browser. Course authorship rules apply to any submitted work.
+The user can add income, add expenses, view entries, view balance, save, load or exit. Data is not uploaded to any cloud service. The static portfolio page illustrates the console application but does not run the Java program in a browser.

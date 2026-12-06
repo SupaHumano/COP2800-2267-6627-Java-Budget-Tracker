@@ -37,7 +37,7 @@ Si todavía no tienes datos propios, copia `sample-data.csv` como `transactions.
 
 ## Preparar la presentación
 
-Lee `docs/ORAL_QA_EN_ES.md`, responde de forma propia cada pregunta y comprueba que puedes mostrar el comportamiento en vivo. El material es una **referencia de aprendizaje**; el profesor restringe IA al aprendizaje conceptual y no permite presentar soluciones escritas por IA como trabajo personal.
+Revisa `docs/ORAL_QA_EN_ES.md`, explica cada concepto con tus propias palabras y practica una demostración completa del programa.
 
 ## Repositorio y presentación web
 

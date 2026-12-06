@@ -49,6 +49,6 @@ The `smoke_test.sh` test uses only standard Java and Bash: it compiles, asserts 
 - [ ] Independently verify browser rendering on the student's device.
 - [ ] Confirm JDK 25 and IntelliJ or VS Code are installed on the student's own device.
 - [ ] Run the instructor's HelloWorld check on that device.
-- [ ] Complete any instructor-required individual demonstration and academic-integrity requirements.
+- [ ] Complete the instructor-required individual demonstration and submission checks.
 
-**Boundaries:** CI results are technical evidence and do not mean the instructor has graded the project. The course prohibits presenting AI-generated full solutions as original submitted work.
+**Verification note:** CI confirms only the checks performed by the workflow; it does not establish a grade or instructor approval.

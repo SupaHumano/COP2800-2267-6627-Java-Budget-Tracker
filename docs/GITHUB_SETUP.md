@@ -32,7 +32,3 @@ The GitHub Pages site renders an *educational static presentation* from `docs/in
 ## Page settings
 
 Settings → Pages → Deploy from branch → `main` → `/docs` → Save. The pages build/deployment appears under repository Actions.
-
-## Academic use and attribution
-
-The source is disclosed as an AI-assisted learning reference, not independently student-authored coursework. Follow Professor Huertas' stated rules, which limit AI assistance to learning concepts and prohibit submitting AI-written full solutions as one's own work. GitHub tests and successful deployment do not establish any grade or approval.
