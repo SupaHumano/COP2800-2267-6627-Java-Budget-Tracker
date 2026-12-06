@@ -13,7 +13,7 @@
 ![Course](https://img.shields.io/badge/COP2800-Final%20Project-6D5CA4)
 [![Java 25 validation](https://github.com/SupaHumano/COP2800-2267-6627-Java-Budget-Tracker/actions/workflows/java-25-validation.yml/badge.svg)](https://github.com/SupaHumano/COP2800-2267-6627-Java-Budget-Tracker/actions/workflows/java-25-validation.yml)
 
-**[Live portfolio](https://supahumano.github.io/COP2800-2267-6627-Java-Budget-Tracker/) · [Java 25 CI evidence](https://github.com/SupaHumano/COP2800-2267-6627-Java-Budget-Tracker/actions/runs/47677905367) · [Course requirements](docs/REQUIREMENTS_MATRIX.md) · [Architecture](docs/ARCHITECTURE.md) · [Oral Q&A EN/ES](docs/ORAL_QA_EN_ES.md) · [Testing](docs/TEST_PLAN.md) · [Visual showcase](docs/index.html)**
+**[Start here (English)](START_HERE_EN.md) · [Comenzar (Español)](START_HERE_ES.md) · [Live portfolio](https://supahumano.github.io/COP2800-2267-6627-Java-Budget-Tracker/) · [Java 25 CI evidence](https://github.com/SupaHumano/COP2800-2267-6627-Java-Budget-Tracker/actions/runs/47677905367) · [Course requirements](docs/REQUIREMENTS_MATRIX.md) · [Architecture](docs/ARCHITECTURE.md) · [Oral Q&A EN/ES](docs/ORAL_QA_EN_ES.md) · [Testing](docs/TEST_PLAN.md) · [Visual showcase](docs/index.html)**
 
 </div>
 
@@ -22,6 +22,8 @@
 ## Project overview
 
 The Java Budget Tracker brings income, expenses, transaction history, balances and local file storage together in one console program. I use three classes to keep the data model, financial calculations and input handling separate. The repository includes source code, runnable examples, test procedures, a bilingual Q&A and a visual overview of the project.
+
+**Coursework note:** This repository includes AI-assisted examples for studying Java concepts. Professor Huertas' project guidelines do not allow AI-written final solutions to be submitted as independently authored work.
 
 ## Project requirements
 
@@ -62,6 +64,8 @@ COP2800-2267-6627-Java-Budget-Tracker/
 ├── BudgetManager.java           # Records, totals, save/load
 ├── sample-data.csv              # Sample records for verification
 ├── README.md                    # Project and setup documentation
+├── START_HERE_ES.md             # Guía de inicio en español
+├── START_HERE_EN.md             # Getting-started guide in English
 ├── .gitignore                   # Excludes personal transaction data and compiled classes
 ├── .github/workflows/java-25-validation.yml # Automated JDK 25 check
 ├── docs/
@@ -102,9 +106,5 @@ The tests check balances, input validation, CSV save/load, repeated loading and 
 - Optional dates use the system date when omitted; displayed amounts are USD.
 - No automatic save on exit: use menu option 5 to preserve changes.
 - Decorative terminal Unicode may render differently across consoles.
-
-## Academic integrity and presentation
-
-Professor Huertas' project instructions allow AI tools for learning concepts, but not for writing the final solution. The source and study materials here are AI-assisted examples; I will verify each feature, understand the design, and follow the course's authorship and submission requirements. A passing build is technical evidence, not an assigned grade.
 
 **Project context:** Juan Luna Santibanez · Miami Dade College · COP2800-2267-6627 · Professor Andres Huertas · Fall 2026.

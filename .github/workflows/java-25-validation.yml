@@ -46,6 +46,12 @@ jobs:
           test -s Transaction.java
           test -s sample-data.csv
           test -s README.md
+          test -s START_HERE_ES.md
+          test -s START_HERE_EN.md
+          grep -Fq '[English version](START_HERE_EN.md)' START_HERE_ES.md
+          grep -Fq '[Versión en español](START_HERE_ES.md)' START_HERE_EN.md
+          grep -Fq 'Juan Luna Santibanez' START_HERE_EN.md
+          grep -Fq 'Andres Huertas' START_HERE_EN.md
           test -s docs/index.html
           test -s docs/ORAL_QA_EN_ES.md
           echo 'PASS: mandatory source and portfolio documentation present'
