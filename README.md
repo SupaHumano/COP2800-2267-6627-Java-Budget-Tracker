@@ -23,7 +23,6 @@
 
 The Java Budget Tracker brings income, expenses, transaction history, balances and local file storage together in one console program. I use three classes to keep the data model, financial calculations and input handling separate. The repository includes source code, runnable examples, test procedures, a bilingual Q&A and a visual overview of the project.
 
-**Development note:** The code and study materials in this repository were prepared with AI assistance. Any graded submission must follow the course requirements for original work.
 
 ## Project requirements
 
