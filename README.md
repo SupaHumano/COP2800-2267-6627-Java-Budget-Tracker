@@ -11,8 +11,9 @@
 ![Paradigm](https://img.shields.io/badge/Paradigm-OOP-0B8170)
 ![Dependencies](https://img.shields.io/badge/Dependencies-None-243447)
 ![Course](https://img.shields.io/badge/COP2800-Final%20Project-6D5CA4)
+[![Java 25 validation](https://github.com/SupaHumano/COP2800-2267-6627-Java-Budget-Tracker/actions/workflows/java-25-validation.yml/badge.svg)](https://github.com/SupaHumano/COP2800-2267-6627-Java-Budget-Tracker/actions/workflows/java-25-validation.yml)
 
-**[Course requirements](docs/REQUIREMENTS_MATRIX.md) · [Architecture](docs/ARCHITECTURE.md) · [Oral Q&A EN/ES](docs/ORAL_QA_EN_ES.md) · [Testing](docs/TEST_PLAN.md) · [Visual showcase](docs/index.html)**
+**[Live portfolio](https://supahumano.github.io/COP2800-2267-6627-Java-Budget-Tracker/) · [Java 25 CI evidence](https://github.com/SupaHumano/COP2800-2267-6627-Java-Budget-Tracker/actions/runs/47677905367) · [Course requirements](docs/REQUIREMENTS_MATRIX.md) · [Architecture](docs/ARCHITECTURE.md) · [Oral Q&A EN/ES](docs/ORAL_QA_EN_ES.md) · [Testing](docs/TEST_PLAN.md) · [Visual showcase](docs/index.html)**
 
 </div>
 
@@ -62,13 +63,14 @@ COP2800-2267-6627-Java-Budget-Tracker/
 ├── sample-data.csv              # Sample records for verification
 ├── README.md                    # Project and setup documentation
 ├── .gitignore                   # Excludes personal transaction data and compiled classes
+├── .github/workflows/java-25-validation.yml # Automated JDK 25 check
 ├── docs/
 │   ├── REQUIREMENTS_MATRIX.md   # Rubric and source traceability
 │   ├── ARCHITECTURE.md          # OOP responsibilities and data flow
 │   ├── ORAL_QA_EN_ES.md         # Bilingual first-person study Q&A
 │   ├── TEST_PLAN.md             # Acceptance scenarios and verification status
 │   ├── PRIOR_WORK_REVIEW.md     # Review of 7 prior machine learning repos
-│   ├── GITHUB_SETUP.md          # Instructions for creating the future repo
+│   ├── GITHUB_SETUP.md          # Deployed repository and Pages setup
 │   └── index.html               # Optional static visual portfolio (not the Java app)
 └── tests/                       # Optional verification helpers, not submitted by default
     ├── BudgetManagerTest.java
@@ -91,7 +93,7 @@ From macOS/Linux or Git Bash, run:
 bash tests/smoke_test.sh
 ```
 
-The helper tests balances, input validation, CSV save/load, reloading without duplicates, and restart behavior. These checks have been run in the preparation environment with its available JDK 21. **JDK 25 runtime and compiler verification still must be performed on your own computer** as required by Professor Huertas. This repository does not claim a course grade or instructor approval.
+The helper tests balances, input validation, CSV save/load, reloading without duplicates, and restart behavior. Local tests passed with JDK 21; the **GitHub Actions [JDK 25 validation run #47677905367](https://github.com/SupaHumano/COP2800-2267-6627-Java-Budget-Tracker/actions/runs/47677905367) also passed**, including Temurin 25 setup, `java`/`javac` checks, compile, unit checks and the console smoke test. This verifies the repository on a hosted JDK 25 runner; it does **not** demonstrate the JDK is installed on the student’s computer or that the instructor has graded or approved the project. The separate optional [GitHub Pages showcase](https://supahumano.github.io/COP2800-2267-6627-Java-Budget-Tracker/) has a successful deployment job.
 
 ## Known limitations
 
