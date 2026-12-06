@@ -49,3 +49,19 @@ jobs:
           test -s docs/index.html
           test -s docs/ORAL_QA_EN_ES.md
           echo 'PASS: mandatory source and portfolio documentation present'
+
+  public-pages-check:
+    name: Verify public GitHub Pages via HTTPS
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    steps:
+      - name: Fetch deployed portfolio homepage
+        shell: bash
+        run: |
+          set -euo pipefail
+          SITE='https://supahumano.github.io/COP2800-2267-6627-Java-Budget-Tracker/'
+          curl --fail --location --silent --show-error --retry 12 --retry-all-errors --retry-delay 10 --max-time 25 "$SITE" -o /tmp/cop2800-page.html
+          grep -Fq 'Juan Luna Santibanez' /tmp/cop2800-page.html
+          grep -Fq 'COP2800-2267-6627' /tmp/cop2800-page.html
+          grep -Fq 'Java Budget Tracker' /tmp/cop2800-page.html
+          echo "PASS: public HTTPS homepage responds and contains expected identity"
